@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\OrderSystemNew\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53D99258-A097-4066-8715-21BF10755FD0}|OrderSystem.Shared\\OrderSystem.Shared.csproj|c:\\ordersystemnew\\ordersystem.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53D99258-A097-4066-8715-21BF10755FD0}|OrderSystem.Shared\\OrderSystem.Shared.csproj|solutionrelative:ordersystem.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|c:\\ordersystemnew\\ordersystemnew\\ordersystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|solutionrelative:ordersystemnew\\ordersystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|c:\\ordersystemnew\\ordersystemnew\\ordersystem\\services\\ieventpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|solutionrelative:ordersystemnew\\ordersystem\\services\\ieventpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|c:\\ordersystemnew\\ordersystemnew\\ordersystem\\services\\eventpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|solutionrelative:ordersystemnew\\ordersystem\\services\\eventpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|c:\\ordersystemnew\\ordersystemnew\\ordersystem\\services\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|solutionrelative:ordersystemnew\\ordersystem\\services\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|c:\\ordersystemnew\\ordersystemnew\\ordersystem\\services\\cosmosorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|solutionrelative:ordersystemnew\\ordersystem\\services\\cosmosorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|c:\\ordersystemnew\\ordersystemnew\\ordersystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9421577D-C7C1-41FE-8E7C-3278487A0A0B}|OrderSystemNew\\OrderSystemNew.csproj|solutionrelative:ordersystemnew\\ordersystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystem.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "OrderSystem.Shared\\Class1.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystem.Shared\\Class1.cs",
+              "RelativeToolTip": "OrderSystem.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:08:38.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventPublisher.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\EventPublisher.cs",
+              "RelativeDocumentMoniker": "OrderSystemNew\\OrderSystem\\Services\\EventPublisher.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\EventPublisher.cs",
+              "RelativeToolTip": "OrderSystemNew\\OrderSystem\\Services\\EventPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:31:02.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "OrderSystemNew\\OrderSystem\\Services\\IOrderRepository.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\IOrderRepository.cs",
+              "RelativeToolTip": "OrderSystemNew\\OrderSystem\\Services\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:30:53.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEventPublisher.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\IEventPublisher.cs",
+              "RelativeDocumentMoniker": "OrderSystemNew\\OrderSystem\\Services\\IEventPublisher.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\IEventPublisher.cs",
+              "RelativeToolTip": "OrderSystemNew\\OrderSystem\\Services\\IEventPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:31:07.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderSystemNew\\OrderSystem\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderSystemNew\\OrderSystem\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:31:18.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CosmosOrderRepository.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\CosmosOrderRepository.cs",
+              "RelativeDocumentMoniker": "OrderSystemNew\\OrderSystem\\Services\\CosmosOrderRepository.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Services\\CosmosOrderRepository.cs",
+              "RelativeToolTip": "OrderSystemNew\\OrderSystem\\Services\\CosmosOrderRepository.cs",
+              "ViewState": "AgIAAAAAAACoMTMzM7MiwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:30:56.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Program.cs",
+              "RelativeDocumentMoniker": "OrderSystemNew\\OrderSystem\\Program.cs",
+              "ToolTip": "C:\\OrderSystemNew\\OrderSystemNew\\OrderSystem\\Program.cs",
+              "RelativeToolTip": "OrderSystemNew\\OrderSystem\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAABIPRcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:02:36.247Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

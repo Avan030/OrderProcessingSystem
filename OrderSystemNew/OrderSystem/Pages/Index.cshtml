@@ -1,0 +1,144 @@
+@page
+@model IndexModel
+@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Order Processing — Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <h1 class="h3 mb-1">Order Processing Dashboard</h1>
+                <p class="text-muted mb-0">Create orders and watch the pipeline process them.</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="card shadow-sm p-4">
+                    <h5 class="mb-3">Create New Order</h5>
+
+                    <form method="post" asp-page-handler="Create">
+                        <div class="mb-3">
+                            <label class="form-label">Customer name</label>
+                            <input asp-for="NewOrder.CustomerName" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Product</label>
+                            <input asp-for="NewOrder.Product" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Quantity</label>
+                            <input asp-for="NewOrder.Quantity" type="number" min="1" class="form-control" />
+                        </div>
+
+                        <div class="d-grid">
+                            <button class="btn btn-primary" type="submit">Submit Order</button>
+                        </div>
+                    </form>
+
+                    @if (!string.IsNullOrEmpty(Model.FeedbackMessage))
+                    {
+                        <div class="alert alert-info mt-3">@Model.FeedbackMessage</div>
+                    }
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="card shadow-sm p-3">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="mb-0">Orders</h5>
+                        <div>
+                            <button id="refreshBtn" class="btn btn-outline-secondary btn-sm">Refresh</button>
+                            <small class="text-muted ms-2">Auto-refresh every 10s</small>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive" id="ordersTableArea">
+                        <table class="table table-hover align-middle">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Order Id</th>
+                                    <th>Customer</th>
+                                    <th>Product</th>
+                                    <th>Qty</th>
+                                    <th>Status</th>
+                                    <th>Created</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model.Orders?.Any() != true)
+                                {
+                                    <tr><td colspan="6" class="text-center text-muted">No orders yet</td></tr>
+                                }
+                                else
+                                {
+                                    foreach (var o in Model.Orders)
+                                    {
+                                        <tr>
+                                            <td style="max-width:180px; word-break:break-all">@o.Id</td>
+                                            <td>@o.CustomerName</td>
+                                            <td>@o.Product</td>
+                                            <td>@o.Quantity</td>
+                                            <td>@o.Status</td>
+                                            <td>@o.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")</td>
+                                        </tr>
+                                    }
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function () {
+            let timer = null;
+            const refreshBtn = document.getElementById('refreshBtn');
+
+            async function refreshOrders() {
+                try {
+                    const resp = await fetch('/api/orders');
+                    if (!resp.ok) return;
+                    const data = await resp.json();
+                    const tbody = document.querySelector('#ordersTableArea tbody');
+                    if (!tbody) return;
+                    tbody.innerHTML = '';
+                    if (!data || data.length === 0) {
+                        tbody.innerHTML = '<tr><td colspan="6" class="text-center text-muted">No orders yet</td></tr>';
+                        return;
+                    }
+                    for (const o of data) {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `<td style="max-width:180px; word-break:break-all">${o.id}</td>
+                                        <td>${o.customerName}</td>
+                                        <td>${o.product}</td>
+                                        <td>${o.quantity}</td>
+                                        <td>${o.status}</td>
+                                        <td>${new Date(o.createdAt).toLocaleString()}</td>`;
+                        tbody.appendChild(tr);
+                    }
+                } catch (e) { console.warn(e); }
+            }
+
+            refreshBtn?.addEventListener('click', () => refreshOrders());
+            timer = setInterval(refreshOrders, 10000);
+            refreshOrders();
+        })();
+    </script>
+</body>
+</html>
